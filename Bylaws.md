@@ -1,20 +1,35 @@
 # DEFINITIONS
 
 **COVERT ECONOMICS** - It is a Corporation in the Eve Online Universe hereafter referred as COVEC with a statement of purpose defined by the By-laws in the scope of this document.
+
 **Player **- It is defined as a Human controlling one or more Characters.
+
 **Bot **- It is a script, program or Artificial Intelligence controlling one or more Characters.
+
 **Character **-It is an entity in the EVE Online Universe controlled by one Player.
+
 **Member **- It is defined as a Character within COVEC Ranks.
+
 **Client **- It is a Character or Member seeking to exchange products or services with COVEC or any of its Members.
+
 **Regular Member** - It is a Member engaged in null space operations conducted by COVEC producing a revenue to the corporation greater than zero ISK in the period of a month.
+
 **Inactive Member** – It is a Member who did not produce any revenue to the corporation within the period of a month or greater.
+
 **Enemy** - Character, Corporation or Alliance with a standing below zero.
+
 **Neutral** - Character Corporation or Alliance with a standing equal to zero.
+
 **Friendly** - Character Corporation or Alliance with a standing greater than zero.
+
 **Executive Meeting** - Is any coordination effort between high ranking Members aimed to deliberate over a subject.
+
 **Simple Majority** - Corresponds a sum of votes equal to or greater than (50% + 1 vote) casted in a deliberation within an Executive Meeting.
+
 **Qualified Majority **- Corresponds a sum of votes equal to or greater than (66% + 1 vote) casted in a deliberation within an Executive Meeting.
+
 **Executive Decision** – Is any decision took by the COVEC CEO without deliberation or approval gathered on an Executive Meeting.
+
 **Executive Deliberation** – Is any decision took during an Executive Meeting based on a Simple or Qualified Majority voting.
 
 
@@ -93,3 +108,72 @@ vii) Executive Hangar.
 Art. 14 - Items given to COVEC, when deployed in the Intern Hangar, should be reprocessed except when the item is:
 - Ammunition,
 - Equipment (or variations) used in one of COVEC’s fittings,
+
+## MEMBERS RIGHTS and DUTIES
+
+Art. 15 - All Members shall be granted access to the Intern Hangar.
+
+Art. 16 - COVEC Interns shall be limited to access only the Intern Hangar.
+
+Art. 17 - The Intern Hangar shall have a number of Venture mining ships equal to a rounded up integer value proportional to 25% of the number of COVEC Interns, according to the fitting policies in place.
+
+Art. 18 - If no Venture is available in the Intern Hangar and a COVEC Intern needs one it is the responsibility of any online Member to manufacture or buy a venture properly fitted and deliver it in the Intern hangar. The responsibility to provide such asset is proportional to the rank of the online Member.
+
+Art. 19 - The Raw Materials Operative shall be capable to view, move items or to move entire containers located in the following hangars:
+i) Mining and Refining Operations Hangar,
+ii) Blueprints Copies Hangar.
+
+Art. 20 - The Industrial Operative shall be capable to view, move items or to move entire containers located in the following hangars:
+i) Manufacturing Operations Hangar,
+ii) Blueprints Copies Hangar.
+
+Art. 21 - The Warfare Operative shall be capable to view, move items or to move entire containers located in the Warfare Operations Hangar.
+
+Art. 22 - The Asset Manager shall be capable to view, move items or to move entire containers located in the following hangars:
+i) Mining and Refining Operations Hangar,
+ii) Manufacturing Operations Hangar,
+iii) Warfare Operations Hangar,
+iv) Blueprints Copies Hangar,
+v) Blueprints Originals and Research Hangar.
+
+Art. 23 – Any Executive shall be capable to view, move items or to move entire containers located in the following hangars:
+i) Mining and Refining Operations Hangar,
+ii) Manufacturing Operations Hangar,
+iii) Warfare Operations Hangar,
+iv) Blueprints Copies Hangar,
+v) Blueprints Originals and Research Hangar,
+vi) Executive Hangar.
+
+Art. 24 – COVEC Associates shall receive a Profit Participation sum of ISK equivalent to 10% of the Net Profit demonstrated in each Quarterly Financial report, subjected to the following restrictions:
+i) The COVEC Associate must be considered a Regular Member for at least 2 out of 3 months in the Quarterly Period evaluated to be eligible for the Profit Participation distribution.
+ii) The Profit Participation distribution must be evaluated based on the Net Profit divided by number of eligible COVEC Associates.
+
+Art. 24 – COVEC Partners shall receive a Profit Participation sum of ISK equivalent to 10% of the Net Profit demonstrated in each Quarterly Financial report, subjected to the following restrictions:
+i) The COVEC Partner must be considered a Regular Member for at least 2 out of 3 months in the Quarterly Period evaluated to be eligible for the Profit Participation distribution.
+ii) The Profit Participation distribution must be evaluated based on the Net Profit divided by number of eligible COVEC Partners.
+iii) The Profit Participation distribution for COVEC Partners is not cumulative with the profit Participation of COVEC Associates.
+
+Art. 25 – COVEC Directors shall receive 1% of the Net Profit demonstrated in each Quarterly Financial report.
+FISCAL RESPONSIBILITY.
+
+Art. 26 - The Corporation shall present, to all its Members, Quarterly and Annual Financial Reports, with the following information:
+i) Balance Sheet,
+ii) Income Statement,
+iii) Statement of changes in equity
+iv) Cash Flow Statement.
+
+Art. 27 – Each COVEC Director shall be assigned a Corporation Wallet for its operational and strategic expenses.
+
+Art. 28 – COVEC Wallets shall receive a Profit Participation sum of ISK equivalent to 24% of the Net Profit demonstrated in each Quarterly Financial report, subjected to the following restrictions:
+i) The COVEC Wallet must be considered Active for at least 2 out of 3 months in the Quarterly Period evaluated to be eligible for the Profit Participation distribution.
+ii) The Profit Participation distribution must be evaluated based on the Net Profit divided by number of eligible COVEC Wallets.
+
+## ALLIANCE and STANDINGS
+
+## WAR
+
+## RECRUITING
+
+## AMENDMENTS
+Art. 100 - Amendments to this document shall be implemented after a simple majority of votes in an executive meeting when such amendment had been proposed and received feedback by other Members.
+Art. 101 - Amendments to this document shall be...
