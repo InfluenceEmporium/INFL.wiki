@@ -174,4 +174,5 @@ ii) The Profit Participation distribution must be evaluated based on the Net Pro
 
 ## AMENDMENTS
 Art. 100 - Amendments to this document shall be implemented after a simple majority of votes in an executive meeting when such amendment had been proposed and received feedback by other Members.
+
 Art. 101 - Amendments to this document shall be...
