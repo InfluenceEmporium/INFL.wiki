@@ -10,7 +10,7 @@
 
 **Member** - It is defined as a Character within COVEC Ranks.
 
-**Client **- It is a Character or Member seeking to exchange products or services with COVEC or any of its Members.
+**Client** - It is a Character or Member seeking to exchange products or services with COVEC or any of its Members.
 
 **Regular Member** - It is a Member engaged in null space operations conducted by COVEC producing a revenue to the corporation greater than zero ISK in the period of a month.
 
@@ -35,7 +35,7 @@
 
 # PURPOSE of the ORGANIZATION
 
-Covert Economics has the purpose to become the preferred corporation in null sectors of EVE Online associated with efficiency and speed to deliver products and services to its customers using applied economical knowledge to grow its market-share while developing a social ambient for its Members to interact without prejudice nor discrimination.
+**Covert Economics** has the purpose to become the preferred corporation in null sectors of EVE Online associated with efficiency and speed to deliver products and services to its customers using applied economical knowledge to grow its market-share while developing a social ambient for its Members to interact without prejudice nor discrimination.
 
 
 ## MEMBERS
@@ -105,9 +105,7 @@ v) Blueprints Copies Hangar,
 vi) Blueprints Originals and Research Hangar,
 vii) Executive Hangar.
 
-Art. 14 - Items given to COVEC, when deployed in the Intern Hangar, should be reprocessed except when the item is:
-- Ammunition,
-- Equipment (or variations) used in one of COVEC’s fittings,
+Art. 14 - Items given to COVEC, when deployed in the Intern Hangar, should be placed in Station Containers.
 
 ## MEMBERS RIGHTS and DUTIES
 
