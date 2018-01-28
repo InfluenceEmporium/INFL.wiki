@@ -2,13 +2,13 @@
 
 **COVERT ECONOMICS** - It is a Corporation in the Eve Online Universe hereafter referred as COVEC with a statement of purpose defined by the By-laws in the scope of this document.
 
-**Player **- It is defined as a Human controlling one or more Characters.
+**Player** - It is defined as a Human controlling one or more Characters.
 
-**Bot **- It is a script, program or Artificial Intelligence controlling one or more Characters.
+**Bot** - It is a script, program or Artificial Intelligence controlling one or more Characters.
 
-**Character **-It is an entity in the EVE Online Universe controlled by one Player.
+**Character** -It is an entity in the EVE Online Universe controlled by one Player.
 
-**Member **- It is defined as a Character within COVEC Ranks.
+**Member** - It is defined as a Character within COVEC Ranks.
 
 **Client **- It is a Character or Member seeking to exchange products or services with COVEC or any of its Members.
 
@@ -26,7 +26,7 @@
 
 **Simple Majority** - Corresponds a sum of votes equal to or greater than (50% + 1 vote) casted in a deliberation within an Executive Meeting.
 
-**Qualified Majority **- Corresponds a sum of votes equal to or greater than (66% + 1 vote) casted in a deliberation within an Executive Meeting.
+**Qualified Majority**- Corresponds a sum of votes equal to or greater than (66% + 1 vote) casted in a deliberation within an Executive Meeting.
 
 **Executive Decision** – Is any decision took by the COVEC CEO without deliberation or approval gathered on an Executive Meeting.
 
